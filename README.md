@@ -1,5 +1,7 @@
 # Hallmarks of stem cell aging — interactive page
 
+**Open it here: https://glustein.github.io/hallmarks-stem-cell-aging/**
+
 An interactive 3D explainer of the five hallmarks of stem cell aging. Open `index.html` (it needs `stemcell-live-audio.m4a` next to it for the narration).
 
 - Film on YouTube (English and Spanish audio, subtitles in both): https://youtu.be/42II_JfBsNo
