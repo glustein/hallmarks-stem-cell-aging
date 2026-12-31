@@ -2,11 +2,11 @@
 
 **Open it here: https://glustein.github.io/hallmarks-stem-cell-aging/**
 
-An interactive 3D explainer of the five hallmarks of stem cell aging. Open `index.html` (it needs `stemcell-live-audio.m4a` next to it for the narration).
+An interactive 3D explainer of the five hallmarks of stem cell aging. Open `index.html` (it needs the two `stemcell-live-audio` files next to it for the narration).
 
 - Film on YouTube (English and Spanish audio, subtitles in both): https://youtu.be/42II_JfBsNo
 - All the animations: https://glustein.github.io/
-- Controls: play/pause (space), drag the timeline, click a chapter name, view buttons (1-6), drag to orbit, wheel to zoom, `M` for narration, `L` for the LAB (drag the dials; `R` resets).
+- Controls: play/pause (space), drag the timeline, click a chapter name, view buttons (1-6), drag to orbit, wheel to zoom, `M` for narration (off, English, Spanish), `L` for the LAB (drag the dials; `R` resets).
 
 Adapted from Rando TA, Brunet A, Goodell MA. Hallmarks of stem cell aging. Cell Stem Cell 2025;32:1038-1054. doi:10.1016/j.stem.2025.06.004. CC BY 4.0.
 
